@@ -3,28 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Aliye & Mustafa Fatih | Nişan Davetiyesi</title>
+  <title>Aliye &amp; Mustafa Fatih | Nişan Davetiyesi</title>
 
   <!-- WhatsApp ve Sosyal Medya Önizleme Kartı Ayarları -->
-  <meta property="og:title" content="Aliye & Mustafa Fatih | Nişan Davetiyesi" />
-  <meta property="og:description" content="13 Aralık 2026 Pazar • Saat 19:30 | SOBE Vakfı, Konya. En mutlu günümüzde sizleri de aramızda görmekten mutluluk duyarız." />
-  <meta property="og:image" content="https://4ng4yvbrb8-maker.github.io/davetiyeler/kapak.jpg" />
-  <meta property="og:url" content="https://4ng4yvbrb8-maker.github.io/davetiyeler/" />
+  <meta property="og:title" content="Aliye &amp; Mustafa Fatih | Nişan Davetiyesi" />
+  <meta property="og:description" content="13 Aralık 2026 Pazar • Saat 19:30 | SOBE Vakfı, Selçuklu/Konya. En mutlu günümüzde sizleri de aramızda görmekten mutluluk duyarız." />
+  <meta property="og:image" content="https://4ng4yvbrb8-maker.github.io/davetiye/kapak.jpg" />
+  <meta property="og:url" content="https://4ng4yvbrb8-maker.github.io/davetiye/" />
   <meta property="og:type" content="website" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet" />
 
   <style>
     :root {
-      --bg-navy: #0b1324;
-      --card-navy: #121d36;
-      --dusty-rose: #d99b9b;
-      --dusty-rose-soft: rgba(217, 155, 155, 0.16);
-      --text-light: #f4ecec;
-      --text-muted: #b8c2d6;
-      --border-rose: rgba(217, 155, 155, 0.32);
+      --bg-cream: #fdfbf7;
+      --border-rose: rgba(217, 155, 155, 0.4);
+      --dark-brown: #3e2723;
+      --dusty-rose: #b07c7c;
+      --dusty-rose-soft: rgba(217, 155, 155, 0.12);
+      --text-dark: #4a3e3e;
+      --text-muted: #756868;
     }
 
     * {
@@ -34,58 +34,104 @@
     }
 
     body {
-      background: radial-gradient(circle at top, #172544 0%, var(--bg-navy) 70%);
-      color: var(--text-light);
+      background-color: var(--bg-cream);
+      background-image: 
+        radial-gradient(circle at 10% 10%, rgba(217, 155, 155, 0.1) 0%, transparent 40%),
+        radial-gradient(circle at 90% 90%, rgba(217, 155, 155, 0.1) 0%, transparent 40%);
+      color: var(--text-dark);
       font-family: 'Plus Jakarta Sans', sans-serif;
       min-height: 100vh;
       display: flex;
       justify-content: center;
       padding: 24px 16px 48px;
       line-height: 1.6;
+      position: relative;
+    }
+
+    /* Sol Üst ve Sağ Üst Doğal Çiçek Motifleri */
+    body::before, body::after {
+      content: "";
+      position: absolute;
+      width: 140px;
+      height: 140px;
+      background-size: contain;
+      background-repeat: no-repeat;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    body::before {
+      top: 0;
+      left: 0;
+      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M5,15 Q30,10 45,25 Q50,15 65,10" stroke="%23b88e8e" stroke-width="1.2" fill="none"/><circle cx="15" cy="14" r="3" fill="%23e8a7a7"/><circle cx="32" cy="11" r="2.5" fill="%23f9d5a5"/><circle cx="48" cy="18" r="3" fill="%23e8a7a7"/><path d="M5,15 Q15,40 30,45" stroke="%239eb89e" stroke-width="0.8" fill="none"/><path d="M12,28 Q18,32 20,25 Q14,21 12,28" fill="%23b88e8e" opacity="0.7"/></svg>');
+    }
+
+    body::after {
+      top: 0;
+      right: 0;
+      transform: scaleX(-1);
+      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M5,15 Q30,10 45,25 Q50,15 65,10" stroke="%23b88e8e" stroke-width="1.2" fill="none"/><circle cx="15" cy="14" r="3" fill="%23e8a7a7"/><circle cx="32" cy="11" r="2.5" fill="%23f9d5a5"/><circle cx="48" cy="18" r="3" fill="%23e8a7a7"/><path d="M5,15 Q15,40 30,45" stroke="%239eb89e" stroke-width="0.8" fill="none"/><path d="M12,28 Q18,32 20,25 Q14,21 12,28" fill="%23b88e8e" opacity="0.7"/></svg>');
     }
 
     .container {
       width: 100%;
-      max-width: 520px;
-      background: var(--card-navy);
+      max-width: 500px;
+      background: #ffffff;
       border: 1px solid var(--border-rose);
-      border-radius: 24px;
-      padding: 36px 26px;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+      border-radius: 28px;
+      padding: 40px 24px;
+      box-shadow: 0 16px 48px rgba(176, 124, 124, 0.08);
       text-align: center;
       position: relative;
       overflow: hidden;
+      z-index: 2;
     }
 
+    /* İnce İç Çerçeve Süsleme */
     .container::before {
       content: "";
       position: absolute;
-      top: 0;
-      left: 50%;
-      transform: translateX(-50%);
-      width: 140px;
-      height: 3px;
-      background: linear-gradient(90deg, transparent, var(--dusty-rose), transparent);
+      top: 12px;
+      left: 12px;
+      right: 12px;
+      bottom: 12px;
+      border: 1px dashed rgba(217, 155, 155, 0.3);
+      border-radius: 20px;
+      pointer-events: none;
     }
 
-    .subtitle {
-      font-size: 0.78rem;
-      letter-spacing: 3px;
+    .invitation-title {
+      font-size: 0.75rem;
+      letter-spacing: 4px;
       text-transform: uppercase;
       color: var(--dusty-rose);
-      margin-bottom: 14px;
+      margin-bottom: 24px;
       font-weight: 600;
     }
 
     .photo-frame {
-      width: 170px;
-      height: 170px;
-      margin: 0 auto 20px;
+      width: 180px;
+      height: 180px;
+      margin: 0 auto 28px;
       border-radius: 50%;
-      padding: 5px;
-      border: 1px solid var(--dusty-rose);
-      background: var(--dusty-rose-soft);
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      padding: 6px;
+      border: 2px solid var(--dusty-rose);
+      background: #fff;
+      box-shadow: 0 8px 24px rgba(176, 124, 124, 0.15);
+      position: relative;
+    }
+
+    /* Fotoğrafın arkasındaki hafif ışıltı çemberi */
+    .photo-frame::after {
+      content: "";
+      position: absolute;
+      top: -4px;
+      left: -4px;
+      right: -4px;
+      bottom: -4px;
+      border-radius: 50%;
+      border: 1px solid rgba(217, 155, 155, 0.3);
+      pointer-events: none;
     }
 
     .photo-frame img {
@@ -98,90 +144,104 @@
 
     h1 {
       font-family: 'Cormorant Garamond', serif;
-      font-size: 2.55rem;
-      font-weight: 600;
-      color: #fff;
+      font-size: 2.7rem;
+      font-weight: 500;
+      color: var(--dark-brown);
       line-height: 1.15;
-      margin-bottom: 8px;
+      margin-bottom: 14px;
     }
 
     h1 span {
       color: var(--dusty-rose);
       font-style: italic;
-      font-weight: 500;
+      font-weight: 400;
     }
 
     .invite-text {
-      color: var(--text-muted);
-      font-size: 0.94rem;
-      margin: 14px auto 24px;
+      color: var(--text-dark);
+      font-size: 0.95rem;
+      margin: 20px auto 28px;
       max-width: 400px;
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 1.25rem;
+      line-height: 1.5;
     }
 
     .parents {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 12px;
-      padding: 16px 10px;
+      gap: 16px;
+      padding: 18px 10px;
       border-top: 1px solid var(--border-rose);
       border-bottom: 1px solid var(--border-rose);
-      margin-bottom: 24px;
-      font-size: 0.85rem;
-      color: var(--text-light);
+      margin-bottom: 28px;
+      font-size: 0.88rem;
+      color: var(--text-dark);
     }
 
     .parents div span {
       display: block;
       font-size: 0.72rem;
       color: var(--dusty-rose);
-      letter-spacing: 1px;
+      letter-spacing: 1.5px;
       text-transform: uppercase;
-      margin-bottom: 4px;
+      margin-bottom: 6px;
+      font-weight: 600;
     }
 
     .event-box {
-      background: rgba(11, 19, 36, 0.65);
+      background: #faf6f0;
       border: 1px solid var(--border-rose);
-      border-radius: 16px;
-      padding: 20px 16px;
-      margin-bottom: 22px;
+      border-radius: 18px;
+      padding: 24px 16px;
+      margin-bottom: 24px;
     }
 
     .event-date {
       font-family: 'Cormorant Garamond', serif;
-      font-size: 1.55rem;
+      font-size: 1.7rem;
       font-weight: 700;
-      color: var(--dusty-rose);
+      color: var(--dark-brown);
       margin-bottom: 4px;
     }
 
     .event-time {
       font-size: 1.05rem;
       font-weight: 600;
-      color: #fff;
+      color: var(--text-dark);
       margin-bottom: 14px;
     }
 
     .program {
-      font-size: 0.86rem;
+      font-size: 0.85rem;
       color: var(--text-muted);
-      margin-bottom: 14px;
-      padding-bottom: 12px;
+      margin-bottom: 16px;
+      padding-bottom: 14px;
       border-bottom: 1px dashed var(--border-rose);
     }
 
     .venue {
       font-weight: 600;
-      font-size: 0.98rem;
-      color: #fff;
-      margin-bottom: 12px;
+      font-size: 1rem;
+      color: var(--dark-brown);
+      margin-bottom: 4px;
+    }
+
+    .address {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      max-width: 320px;
+      margin-left: auto;
+      margin-right: auto;
     }
 
     .map-btn {
       display: inline-block;
-      padding: 10px 20px;
+      padding: 10px 22px;
       border-radius: 999px;
-      background: var(--dusty-rose-soft);
+      background: #ffffff;
       border: 1px solid var(--dusty-rose);
       color: var(--dusty-rose);
       text-decoration: none;
@@ -192,22 +252,21 @@
 
     .map-btn:hover {
       background: var(--dusty-rose);
-      color: var(--bg-navy);
+      color: #ffffff;
     }
 
-    /* Katılım Bildirimi (LCV) Formu */
     .rsvp-section {
-      background: rgba(11, 19, 36, 0.65);
+      background: #faf6f0;
       border: 1px solid var(--border-rose);
-      border-radius: 16px;
-      padding: 22px 18px;
+      border-radius: 18px;
+      padding: 24px 20px;
       text-align: left;
     }
 
     .rsvp-title {
       font-family: 'Cormorant Garamond', serif;
-      font-size: 1.45rem;
-      color: var(--dusty-rose);
+      font-size: 1.55rem;
+      color: var(--dark-brown);
       text-align: center;
       margin-bottom: 4px;
     }
@@ -216,28 +275,28 @@
       font-size: 0.82rem;
       color: var(--text-muted);
       text-align: center;
-      margin-bottom: 16px;
+      margin-bottom: 18px;
     }
 
     .form-group {
-      margin-bottom: 14px;
+      margin-bottom: 16px;
     }
 
     .form-group label {
       display: block;
       font-size: 0.82rem;
-      color: var(--text-light);
+      color: var(--text-dark);
       margin-bottom: 6px;
       font-weight: 500;
     }
 
     .form-input {
       width: 100%;
-      padding: 11px 14px;
+      padding: 12px 14px;
       border-radius: 10px;
       border: 1px solid var(--border-rose);
-      background: var(--card-navy);
-      color: #fff;
+      background: #ffffff;
+      color: var(--text-dark);
       font-family: inherit;
       font-size: 0.92rem;
       outline: none;
@@ -264,8 +323,8 @@
       height: 44px;
       border-radius: 10px;
       border: 1px solid var(--border-rose);
-      background: var(--card-navy);
-      color: var(--text-light);
+      background: #ffffff;
+      color: var(--text-dark);
       font-weight: 600;
       font-size: 0.95rem;
       cursor: pointer;
@@ -275,17 +334,17 @@
 
     .count-options input[type="radio"]:checked + label {
       background: var(--dusty-rose);
-      color: var(--bg-navy);
+      color: #ffffff;
       border-color: var(--dusty-rose);
     }
 
     .submit-btn {
       width: 100%;
-      padding: 13px;
+      padding: 14px;
       border: none;
       border-radius: 12px;
       background: var(--dusty-rose);
-      color: var(--bg-navy);
+      color: #ffffff;
       font-family: inherit;
       font-size: 0.95rem;
       font-weight: 600;
@@ -303,26 +362,61 @@
       margin-top: 14px;
       padding: 12px;
       border-radius: 10px;
-      background: rgba(217, 155, 155, 0.18);
+      background: rgba(217, 155, 155, 0.1);
       border: 1px solid var(--dusty-rose);
-      color: #fff;
+      color: var(--dark-brown);
       font-size: 0.86rem;
       text-align: center;
+    }
+
+    /* Alt Köşeler Çiçek Süsleri */
+    .bot-decoration {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 60px;
+      background-size: contain;
+      background-repeat: no-repeat;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .bot-left {
+      bottom: 0;
+      left: 0;
+      width: 120px;
+      height: 120px;
+      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M10,90 Q30,85 35,70 Q45,80 60,85" stroke="%23b88e8e" stroke-width="1.2" fill="none"/><circle cx="15" cy="85" r="2.5" fill="%23f9d5a5"/><circle cx="32" cy="74" r="3" fill="%23e8a7a7"/><circle cx="48" cy="80" r="2.5" fill="%23e8a7a7"/><path d="M15,90 Q40,65 45,60" stroke="%239eb89e" stroke-width="0.8" fill="none"/></svg>');
+      position: absolute;
+    }
+
+    .bot-right {
+      bottom: 0;
+      right: 0;
+      width: 120px;
+      height: 120px;
+      transform: scaleX(-1);
+      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M10,90 Q30,85 35,70 Q45,80 60,85" stroke="%23b88e8e" stroke-width="1.2" fill="none"/><circle cx="15" cy="85" r="2.5" fill="%23f9d5a5"/><circle cx="32" cy="74" r="3" fill="%23e8a7a7"/><circle cx="48" cy="80" r="2.5" fill="%23e8a7a7"/><path d="M15,90 Q40,65 45,60" stroke="%239eb89e" stroke-width="0.8" fill="none"/></svg>');
+      position: absolute;
     }
   </style>
 </head>
 <body>
+  <div class="bot-left"></div>
+  <div class="bot-right"></div>
+
   <div class="container">
-    <div class="subtitle">Nişan Merasimi</div>
+    <div class="invitation-title">Nişan Davetiyesi</div>
 
     <div class="photo-frame">
-      <img src="kapak.jpg" alt="Aliye & Mustafa Fatih" />
+      <img src="kapak.jpg" alt="Aliye &amp; Mustafa Fatih" />
     </div>
 
     <h1>Aliye <span>&amp;</span> Mustafa Fatih</h1>
 
     <p class="invite-text">
-      Değerli misafirlerimiz, birlikteliğimizin ilk adımını atacağımız nişan merasimimizde sizleri de aramızda görmekten mutluluk duyarız.
+      “Birlikteliğimizin ilk adımını atacağımız bu mutlu günümüzde sizleri de aramızda görmekten mutluluk duyarız.”
     </p>
 
     <div class="parents">
@@ -342,8 +436,9 @@
       <div class="program">
         19:30 Misafir Karşılama &bull; 20:00 Nişan Merasimi
       </div>
-      <div class="venue">SOBE Vakfı, Konya</div>
-      <a class="map-btn" href="https://maps.google.com/?q=SOBE+Vakfı+Konya" target="_blank" rel="noopener">
+      <div class="venue">SOBE Vakfı</div>
+      <div class="address">Yazır Mahallesi, Sobe Sokak No:1, Selçuklu/Konya</div>
+      <a class="map-btn" href="https://maps.app.goo.gl/uP4V5qL16YvGAn4M6" target="_blank" rel="noopener">
         📍 Konumu Haritada Aç
       </a>
     </div>
