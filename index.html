@@ -14,7 +14,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
 
   <style>
     :root {
@@ -74,25 +74,25 @@
       z-index: 1;
     }
 
-    /* Animasyon Tanımları */
+    /* Animasyon Tanımları (daha belirgin hareket) */
     @keyframes swayLeft {
       0%, 100% { transform: rotate(0deg) translateY(0px); }
-      50% { transform: rotate(3.2deg) translateY(3px); }
+      50% { transform: rotate(7deg) translateY(8px); }
     }
 
     @keyframes swayRight {
       0%, 100% { transform: scaleX(-1) rotate(0deg) translateY(0px); }
-      50% { transform: scaleX(-1) rotate(3.2deg) translateY(3px); }
+      50% { transform: scaleX(-1) rotate(7deg) translateY(8px); }
     }
 
     @keyframes swaySideLeft {
       0%, 100% { transform: rotate(0deg) translateX(0px); }
-      50% { transform: rotate(2.5deg) translateX(3px); }
+      50% { transform: rotate(6deg) translateX(9px); }
     }
 
     @keyframes swaySideRight {
       0%, 100% { transform: scaleX(-1) rotate(0deg) translateX(0px); }
-      50% { transform: scaleX(-1) rotate(2.5deg) translateX(3px); }
+      50% { transform: scaleX(-1) rotate(6deg) translateX(9px); }
     }
 
     @keyframes photoZoomSettle {
@@ -135,7 +135,7 @@
       width: 165px;
       height: 165px;
       transform-origin: top left;
-      animation: swayLeft 5.5s ease-in-out infinite;
+      animation: swayLeft 4.5s ease-in-out infinite;
     }
 
     .floral-top-right {
@@ -144,25 +144,26 @@
       width: 165px;
       height: 165px;
       transform-origin: top right;
-      animation: swayRight 6s ease-in-out infinite;
+      animation: swayRight 5s ease-in-out infinite;
     }
 
+    /* Orta çiçekler yukarı alındı, aile isimlerini artık kapatmıyor */
     .floral-mid-left {
-      top: 37%;
+      top: 215px;
       left: -8px;
-      width: 105px;
-      height: 185px;
+      width: 95px;
+      height: 170px;
       transform-origin: left center;
-      animation: swaySideLeft 6.5s ease-in-out infinite;
+      animation: swaySideLeft 5s ease-in-out infinite;
     }
 
     .floral-mid-right {
-      top: 37%;
+      top: 215px;
       right: -8px;
-      width: 105px;
-      height: 185px;
+      width: 95px;
+      height: 170px;
       transform-origin: right center;
-      animation: swaySideRight 7s ease-in-out infinite;
+      animation: swaySideRight 5.5s ease-in-out infinite;
     }
 
     .floral-bot-left {
@@ -487,7 +488,7 @@
     <span class="sparkle s3"></span>
     <span class="sparkle s4"></span>
 
-    <!-- Parmağınla İşaret Ettiğin Sol Üst ve Sağ Üst Hareketli Çiçek Dalları -->
+    <!-- Sol Üst ve Sağ Üst Hareketli Çiçek Dalları -->
     <svg class="floral floral-top-left" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path d="M6 26 C52 20, 94 36, 136 16" stroke="#8ea685" stroke-width="1.6" stroke-linecap="round"/>
       <path d="M16 6 C20 56, 42 102, 20 148" stroke="#8ea685" stroke-width="1.6" stroke-linecap="round"/>
@@ -632,7 +633,7 @@
         </div>
         <div class="venue">SOBE Vakfı</div>
         <div class="address">Yazır Mahallesi, Sobe Sokak No:1, Selçuklu/Konya</div>
-        <a class="map-btn" href="https://maps.google.com/?q=37.959861,32.518639" target="_blank" rel="noopener">
+        <a class="map-btn" href="https://maps.google.com/maps/place//data=!4m2!3m1!1s0x14d08dd8170fd987:0xad1d9e56a43cc859?entry=s&sa=X&hl=tr" target="_blank" rel="noopener">
           📍 Konumu Haritada Aç
         </a>
       </div>
